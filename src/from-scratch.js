@@ -30,7 +30,6 @@ const petJudger = (petBreed, petName) => {
   } else {
     console.log('What an...interesting pet.')
   }
-
 };
 
 // ============================================
@@ -64,7 +63,7 @@ const letterCaseCounts = (str) => {
   const freq = {
     lowercase: 0,
     uppercase: 0,
-    neither: 0
+    neither: 0,
   }
   for (let i = 0; i < str.length; i++) {
     if (str.charCodeAt(i) > 96 && str.charCodeAt(i) < 123) {
