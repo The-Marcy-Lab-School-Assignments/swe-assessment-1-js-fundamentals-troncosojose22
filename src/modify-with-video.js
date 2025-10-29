@@ -20,7 +20,7 @@
   - The bugs you found (what's wrong and why)
   - The fixes you implemented
 
-  ADD YOUR LOOM LINK HERE: __________
+  ADD YOUR LOOM LINK HERE: https://www.loom.com/share/1c80be1ab4054868bc30b827a4917016?sid=762bbc8f-8821-4ef4-88ab-0b196904cc21
 */
 
 const players = [
@@ -31,8 +31,10 @@ const players = [
 ];
 
 const increaseScore = (name) => {
-  for (let i = 0; i <= players.length; i++) {
-    if (players[i].name = name) {
+  // switched to < instead of <=
+  for (let i = 0; i < players.length; i++) {
+    // switched to === instead of =
+    if (players[i].name === name) {
       players[i].score += 1;
     }
   }
@@ -54,7 +56,8 @@ const resetAllScores = () => {
 }
 
 const resetSingleScore = (player) => {
-  score = 0;
+  // changed to player.score to access the object
+  player.score = 0;
 }
 
 const getTopScorer = () => {
