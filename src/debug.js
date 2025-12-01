@@ -36,7 +36,7 @@ const fixVariables = (temp) => {
 const doubleAllItemsPurely = (arr) => {
   const newArr = [...arr]
   for (let i = 0; i < arr.length; i++) {
-    newArr[i] = newArr[i] * 2;
+    newArr[i] *= 2;
   }
   return newArr;
 };
